@@ -1,0 +1,83 @@
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #1B244A;
+    max-width: 575px;
+    margin: auto;
+    display: grid;                
+    place-items: center;        
+    min-height: 100vh; 
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10vw;
+}
+
+.team-box {
+    display: flex;
+    flex-direction: column;
+    gap: 5vh;
+    justify-content: center;
+}
+
+.score-box {
+    background-color: black;
+    width: 155px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.score {
+    color: tomato;
+    font-size: 90px;
+    font-family: 'Cursed Timer ULiL', sans-serif;   
+}
+
+h3 {
+    font-size: 40px;
+    font-family: Verdana, Geneva, sans-serif;
+    text-align: center;
+    color: white;
+}
+
+.button-box {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.plus-button {
+    padding: 10px;
+    text-align: center;
+    border-color: #9AABD8;
+    color: #9AABD8;
+    font-size: 18px;
+    font-family: 'Cursed Timer ULiL', sans-serif;
+    background: none;
+    border-radius: 5px;
+}
+
+.reset-box {
+    width: 100%;
+    display: grid;
+    place-items: center;
+}
+
+#reset-button {
+    border-color: darkgray;
+    padding: 10px;
+    border-radius: 5px;
+    color: dimgrey;
+    font-size: 15px;
+    font-weight: 900;
+    font-family: Verdana, Geneva, sans-serif;
+}

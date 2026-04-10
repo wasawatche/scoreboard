@@ -1,0 +1,36 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <link href="https://fonts.cdnfonts.com/css/cursed-timer-ulil" rel="stylesheet">
+    </head>
+    <body>
+        <div class="container">
+            <div class="team-box">
+                <h3>HOME</h3>
+                <div class="score-box">
+                    <p class="score" id="home-score">0</p>
+                </div>
+                <div class="button-box">
+                    <button class='plus-button' onclick="plusOne('home-score')">+1</button>
+                    <button class='plus-button' onclick="plusTwo('home-score')">+2</button>
+                    <button class='plus-button' onclick="plusThree('home-score')">+3</button>
+                </div>
+            </div>
+            <div class="team-box">
+                <h3>GUEST</h3>
+                <div class="score-box">
+                    <p class="score" id="guest-score">0</p>
+                </div>
+                <div class="button-box">
+                    <button class='plus-button' onclick="plusOne('guest-score')">+1</button>
+                    <button class='plus-button' onclick="plusTwo('guest-score')">+2</button>
+                    <button class='plus-button' onclick="plusThree('guest-score')">+3</button>
+                </div>
+            </div>
+        </div>
+        <div class='reset-box'>
+            <button id='reset-button' onclick='resetGame()'>RESET</button>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
